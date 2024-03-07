@@ -1,6 +1,6 @@
 # Proudcts
 ## Power BI service (app.powerbi.com)
-For *business user*
+[For *business user*](https://learn.microsoft.com/en-us/power-bi/consumer/end-user-consumer)
 
 ## Power BI Desktop
 For *designer*
