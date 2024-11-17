@@ -27,6 +27,3 @@ Welcome to the BI-collection wiki!
   - It means restricted reuse and a requirement to duplicate the logic wherever the original tool can’t be used. 
 
 
-
-# Sibling
-- [davidkhala/oracle-analytic](https://github.com/davidkhala/oracle-analytic)
