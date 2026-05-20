@@ -7,3 +7,4 @@
 # FineVis
 可视化大屏专门工具
 - 零代码
+- pricing: 80k HKD per annum
