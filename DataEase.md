@@ -1,6 +1,9 @@
 tags: 国产, opensource, freemium
 
 
+
+- created by [飞致云](https://www.fit2cloud.com/)
+  - 2014-2026
 - [web](https://dataease.io/)
 - [source](https://github.com/dataease/dataease/)
 - [demo site](https://demo.dataease.cn)
