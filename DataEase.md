@@ -17,5 +17,8 @@ tags: 国产, opensource, freemium
   - simply a web wrapper of community edition server
 - [template marketplace](https://templates.dataease.cn/) 
 
+Paid Features
+- X-Pack
+
 # Limit
 - REST API AuthN 类型只支持Basic Auth
